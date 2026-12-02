@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VAREL — refined everyday footwear. Discover our signature black leather loafer.">
+  <title>VAREL — Timeless Footwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A considered approach to everyday footwear</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="VAREL home">VAREL<span>®</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#collection">Discover</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE SIGNATURE COLLECTION · 001</p>
+        <h1>Quiet confidence.<br><em>Every step.</em></h1>
+        <p class="hero-description">A refined take on an everyday classic. Thoughtful details, a timeless silhouette, and a design made to move with you.</p>
+        <a class="text-link" href="#collection">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/loafers-studio.webp" alt="VAREL black leather loafers photographed on a light background">
+        <span class="image-note">FORM · FUNCTION · FINISH</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <p>LESS, BUT BETTER.</p>
+      <p>Designed to become part of your everyday.</p>
+    </section>
+
+    <section class="collection section-pad" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE FIRST EDITION</p>
+          <h2>Made to be worn.<br><em>Made to last.</em></h2>
+        </div>
+        <p class="section-note">One considered silhouette. A versatile essential for days that move from casual to refined.</p>
+      </div>
+
+      <div class="product-layout">
+        <div class="product-gallery">
+          <button class="gallery-main" aria-label="View product image">
+            <img id="main-product-image" src="assets/loafers-studio.webp" alt="Black leather loafer pair">
+            <span class="gallery-expand">VIEW DETAIL ↗</span>
+          </button>
+          <div class="gallery-thumbs">
+            <button class="thumb active" data-image="assets/loafers-studio.webp" aria-label="View studio product photo"><img src="assets/loafers-studio.webp" alt=""></button>
+            <button class="thumb" data-image="assets/loafers-top.webp" aria-label="View top view"><img src="assets/loafers-top.webp" alt=""></button>
+            <button class="thumb" data-image="assets/loafers-on-feet.jpg" aria-label="View loafers worn"><img src="assets/loafers-on-feet.jpg" alt=""></button>
+            <button class="thumb" data-image="assets/loafers-detail.jpg" aria-label="View product detail"><img src="assets/loafers-detail.jpg" alt=""></button>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <p class="eyebrow">VAREL · STYLE 001</p>
+          <h3>The Gathered Penny Loafer</h3>
+          <p class="product-price">Price available on request</p>
+          <div class="thin-rule"></div>
+          <p class="product-description">A modern interpretation of the penny loafer, defined by a clean black upper, gathered apron-toe detailing, and a structured sole.</p>
+          <div class="detail-row"><span>COLOUR</span><span>Obsidian Black</span></div>
+          <div class="detail-row"><span>STYLE</span><span>Penny Loafer</span></div>
+          <div class="detail-row"><span>SIZE</span><span>Ask us for availability</span></div>
+          <a class="button button-dark whatsapp-order" href="#" target="_blank" rel="noopener">Enquire via WhatsApp <span>↗</span></a>
+          <p class="small-note">Send us a message for pricing, sizing, and availability.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <p class="eyebrow">A VAREL POINT OF VIEW</p>
+      <h2>Elegance lives in<br><em>the details.</em></h2>
+      <p>We believe everyday footwear deserves the same attention as the moments that matter. VAREL begins with a simple idea: create considered pieces that feel effortless, look timeless, and earn a place in your daily rotation.</p>
+    </section>
+
+    <section class="wear-section">
+      <div class="wear-image"><img src="assets/loafers-on-feet.jpg" alt="Black VAREL loafers styled with white socks"></div>
+      <div class="wear-copy">
+        <p class="eyebrow">FROM DAY TO EVENING</p>
+        <h2>One pair.<br><em>Many moments.</em></h2>
+        <p>Designed to complement your own way of dressing — from relaxed essentials to more considered looks.</p>
+        <a class="text-link" href="#contact">Find your pair <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top">
+      <div>
+        <a class="wordmark footer-wordmark" href="#home">VAREL<span>®</span></a>
+        <p class="footer-tagline">Timeless footwear. Refined by detail.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <a class="whatsapp-order" href="#" target="_blank" rel="noopener">WhatsApp enquiries ↗</a>
+        <p class="small-note">Instagram: add your brand account</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> VAREL. All rights reserved.</span><span>MADE WITH INTENTION.</span></div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image">×</button>
+    <img src="assets/loafers-studio.webp" alt="Enlarged black leather loafers">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
